@@ -1,0 +1,122 @@
+/* <div className='previewSection' id='previewGeneral'>
+        <h1 id='previewTitle'>Joe Bloggs</h1>
+        <span>
+            <p id='previewEmail'>joe.bloggs@email.com</p>
+            <p id='previewNumber'>+44 0123 456789</p>
+            <p id='previewLocation'>London, UK</p>
+        </span>
+    </div>
+
+    <div className='previewSection' id='previewExperience'>
+        <h3>PRACTICAL EXPERIENCE</h3>
+
+        <div className='previewExperience' id='previewExperience1'>
+            <span>
+                <h4 className='previewTitle'>Job Title</h4>
+                <h6 className='previewDate'>2023 - Present</h6>
+            </span>
+            <p className='previewSubTitle'>Company Name</p>
+            <p className='previewDesc'>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Praesentium error et, voluptatum dolorem, assumenda aperiam quidem ipsum unde ex velit, alias rerum nisi veniam eveniet esse quis. Quas, officia ullam!</p>
+        </div>
+    </div>
+
+    <div className='previewSection' id='previewEducation'>
+        <h3>EDUCATION</h3>
+
+        <div className='previewEducation' id='previewEducation1'> */
+
+
+.previewContainer * {
+    /* outline: solid 1px red; */
+}
+
+.previewSection {
+    display: flex;
+    flex-direction: column;
+}
+
+
+#previewGeneral {
+    gap: 10px;
+    border-bottom: solid 2px var(--text-body);
+}
+
+#previewTitle {
+    margin: 0;
+
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+#previewGeneral > span {
+    margin-bottom: 12px;
+    display: flex;
+    text-wrap: none;
+}
+
+#previewNumber::before, #previewLocation::before {
+    content: '•';
+    color: var(--border);
+    margin: 0 10px;
+}
+
+
+.previewSection > div > span {
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.previewDesc, .previewSection > span p {
+    font-size: 12px;
+    line-height: 150%;
+    color: var(--text-primary);
+}
+.previewSection h3 {
+    margin-bottom: 12px;
+    border-bottom: solid 1px var(--border);
+
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-subtitle);
+    letter-spacing: 0.5px;
+}
+.previewTitle {
+    line-height: 100%;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+.previewDate {
+    line-height: 100%;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-other);
+    letter-spacing: 0px;
+}
+.previewSubTitle {
+    margin-bottom: 10px;
+
+    line-height: 100%;
+    font-size: 12px;
+    font-weight: 600;
+    color: #0369a1;
+}
+
+
+
+
+
+
+#previewExperience {
+
+}
+
+
+
+#previewEducation {
+    
+}
