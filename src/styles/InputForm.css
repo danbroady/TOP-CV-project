@@ -1,32 +1,25 @@
 .addSection {
-    /* display: flex;
-    flex-direction: row; */
-    
+    display: flex;
+    align-items: center;
     padding: 10px 18px;
+    gap: 10px;
 
     border-radius: 16px;
     border: dashed 1px var(--border);
     background-color: #f1f5f9;
     font-size: 16px;
-    color: var(--text-subtitle);
+    color: var(--text-secondary);
     font-weight: 600;
-}
-.addSection > p {
-    display: flex;
-    flex-direction: row;
-    gap: 10px;
-}
-#plus {
-    color: var(--text-other);
-    font-size: 26px;
-    vertical-align: middle;
-    align-self: center;
 
+    transition: background-color 0.3s ease, border 0.3s ease;
 }
-.addSection p {
-    vertical-align: middle;
-    align-items: center;
-    height: 26px;
+
+.plusSVG, .crossSVG {
+    color: var(--text-other);
+}
+.addSection:hover {
+    background-color: #e8edf1;
+    border: dashed 1px #cbd0d4;
 }
 
 
@@ -53,6 +46,11 @@
     border-top-right-radius: 16px;
     background-color: #f1f5f9;
 }
+.inputCard header div {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
 
 .inputTitle {
     color: var(--text-header);
@@ -74,6 +72,11 @@
 }
 .btnSubmit:hover {
     background-color: rgb(3 105 161);
+}
+
+.btnRemove {
+    display: inline-flex;
+    align-items: center;
 }
 
 
@@ -123,7 +126,7 @@ textarea {
         min-width: 220px;
     }
     
-    .inputTitle {
+    .inputTitle, .addSection {
         font-size: 14px;
     }
     .btnSubmit {

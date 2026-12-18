@@ -1,31 +1,3 @@
-/* <div className='previewSection' id='previewGeneral'>
-        <h1 id='previewTitle'>Joe Bloggs</h1>
-        <span>
-            <p id='previewEmail'>joe.bloggs@email.com</p>
-            <p id='previewNumber'>+44 0123 456789</p>
-            <p id='previewLocation'>London, UK</p>
-        </span>
-    </div>
-
-    <div className='previewSection' id='previewExperience'>
-        <h3>PRACTICAL EXPERIENCE</h3>
-
-        <div className='previewExperience' id='previewExperience1'>
-            <span>
-                <h4 className='previewTitle'>Job Title</h4>
-                <h6 className='previewDate'>2023 - Present</h6>
-            </span>
-            <p className='previewSubTitle'>Company Name</p>
-            <p className='previewDesc'>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Praesentium error et, voluptatum dolorem, assumenda aperiam quidem ipsum unde ex velit, alias rerum nisi veniam eveniet esse quis. Quas, officia ullam!</p>
-        </div>
-    </div>
-
-    <div className='previewSection' id='previewEducation'>
-        <h3>EDUCATION</h3>
-
-        <div className='previewEducation' id='previewEducation1'> */
-
-
 .previewContainer * {
     /* outline: solid 1px red; */
 }
