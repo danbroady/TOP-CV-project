@@ -5,6 +5,7 @@
 
 /* Nav styling */
 nav {
+  z-index: 100;
   width: 100%;
   padding: 8px 15px;
   position: sticky;
@@ -47,11 +48,16 @@ nav button {
 #btnClear:hover {
   background-color: rgb(76 5 25 / 0.7);
 } 
-#btnReset:hover {
+#btnDownload:hover, #btnReset:hover {
   background-color: #334155;
 }
+button {
+  cursor: pointer;
+}
 
-
+.mainWrapper, .inputContainer, .previewContainer, .pdfScaleWrapper {
+  min-width: 0;
+}
 .mainWrapper {
   display: flex;
   flex-direction: row;
@@ -62,8 +68,11 @@ nav button {
 }
 
 .inputContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
   width: 35%;
-  min-width: min-content;
+  /* min-width: min-content; */
   max-width: 600px;
   padding: 20px;
   border-right: solid 1px var(--border);
@@ -77,16 +86,33 @@ nav button {
   display: flex;
   justify-content: center;
   align-items: flex-start;
+  overflow: hidden;
 }
+.pdfScaleWrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
 #pdfContainer {
-  aspect-ratio: 1/1.414;
-  width: 80%;
-  max-width: 900px;
-  padding: 48px;
-  /* overflow-y: scroll; */
+  font-size: 12px;
+
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  /* gap: 20px; */
+  gap: 1.67em;
+
+  height: 1123px;
+  width: 794px;
+  /* padding: 48px; */
+  padding: 4em;
 
   background-color: var(--bg-pdf);
   box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  overflow-y: scroll;
+
+  transform-origin: top center;
 }
 
 
@@ -97,8 +123,6 @@ nav button {
   .inputContainer, .previewContainer {
     width: 100%;
     max-width: 100%;
-    padding: 0px;
-
   }
   .inputContainer {
     padding: 20px 10px;
@@ -111,15 +135,37 @@ nav button {
     padding: 20px 0;
   }
 
-  #pdfContainer {
-    min-height: 400px;
-    width: 90%;
-    padding: 32px;
-  }
-
   nav button {
     font-size: 12px;
     padding: 0px 10px;
   }
 
+}
+
+@media print {
+
+  nav,
+  .inputContainer {
+    display: none !important;
+  }
+
+  .mainWrapper,
+  .previewContainer,
+  .pdfScaleWrapper {
+    display: block !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 8px !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    background: transparent !important;
+  }
+
+  #pdfContainer {
+    transform: none !important;
+    width: 100% !important;
+    min-height: auto !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+  }
 }
