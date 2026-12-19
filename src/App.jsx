@@ -200,7 +200,7 @@ function App() {
   return (
     <>
       <nav>
-        <h2>CV Builder</h2>
+        <h2>Simple CV</h2>
         <div>
           <button id='btnDownload' type="button" onClick={() => window.print()}>Download PDF</button>
           <button id='btnReset' type="button" onClick={handleReset}>Reset Sample Data</button>
