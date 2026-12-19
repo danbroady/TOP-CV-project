@@ -1,16 +1,26 @@
-# React + Vite
+<h1 align="center">Welcome to Simple CV - A TOP Project 👋</h1>
+<!-- <p align="center">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-blue.svg?cacheSeconds=2592000" />
+  <a href="#" target="_blank">
+    <img alt="License: ISC" src="https://img.shields.io/badge/License-ISC-yellow.svg" />
+  </a>
+</p> -->
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> As my first React project, this is an interactive, split-screen CV generator built as part of The Odin Project curriculum. The primary objective of this project was to practice React fundamentals, specifically component-based architecture, state management, and controlled form inputs. Users can edit personal details, add multiple education and experience entries, and see a formatted CV preview alongside quick utility controls to reset sample data, clear fields, or download a PDF.
 
-Currently, two official plugins are available:
+### 💻 [GH Repo](https://github.com/danbroady/TOP-CV-project)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 🚀 [Live Demo](https://danbroady.github.io/TOP-CV-project/)
 
-## React Compiler
+## 🛠️ Built With
+* **React** — Component-based UI, state management (`useState`), props, and controlled form inputs
+* **JSX** — Dynamic array updates, form submission handling, and utility controls
+* **HTML5 / CSS3** — Split-screen layout (editor sidebar and document preview), form styling, and print/PDF-ready document formatting
+* **Node.js Ecosystem (Vite/npm)** — Local development server, bundling, and package management
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Author
 
-## Expanding the ESLint configuration
+👤 **Dan Broady**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Github: [@danbroady](https://github.com/danbroady)
+* LinkedIn: [@danielbroady](https://linkedin.com/in/danielbroady)
